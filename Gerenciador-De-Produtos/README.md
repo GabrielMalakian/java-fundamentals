@@ -1,18 +1,75 @@
-## Getting Started
+# Gerenciador de Produtos
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Projeto desenvolvido em Java com o objetivo de praticar os fundamentos da programação orientada a objetos e a manipulação de arrays.
 
-## Folder Structure
+## Sobre o projeto
 
-The workspace contains two folders by default, where:
+O Gerenciador de Produtos é uma aplicação executada pelo terminal que permite cadastrar três produtos, armazenando seus nomes e preços, e exibir as informações cadastradas.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+O projeto faz parte do repositório [java-fundamentals](https://github.com/GabrielMalakian/java-fundamentals), criado para reunir exercícios práticos durante meu aprendizado de Java.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Funcionalidades
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+- Cadastro de três produtos pelo terminal.
+- Armazenamento dos produtos em um array.
+- Validação de preços, impedindo a atribuição de valores menores ou iguais a zero.
+- Exibição dos dados dos produtos cadastrados.
+- Contagem da quantidade de produtos cadastrados.
 
-## Dependency Management
+## Tecnologias e conceitos
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+- Java
+- Programação Orientada a Objetos (POO)
+- Classes e objetos
+- Encapsulamento
+- Construtores
+- Getters e Setters
+- Arrays
+- Estruturas de repetição (`for` e `for-each`)
+- Entrada de dados com `Scanner`
+- Formatação de números com `Locale` e `printf`
+
+## Estrutura do projeto
+
+```text
+Gerenciador-De-Produtos/
+├── .gitignore
+├── README.md
+└── src/
+    ├── Main.java
+    └── Product.java
+```
+
+## Como executar
+
+**1. Clone o repositório:**
+
+```bash
+git clone https://github.com/GabrielMalakian/java-fundamentals.git
+```
+
+**2. Entre na pasta do projeto:**
+
+```bash
+cd java-fundamentals/Gerenciador-De-Produtos
+```
+
+**3. Compile os arquivos Java:**
+
+```bash
+javac -d bin src/*.java
+```
+
+**4. Execute a aplicação:**
+
+```bash
+java -cp bin Main
+```
+
+## Objetivo de aprendizagem
+
+Este exercício foi desenvolvido para consolidar os fundamentos de Java, especialmente a criação de classes, encapsulamento, manipulação de arrays e estruturas de repetição.
+
+---
+
+Desenvolvido como parte da minha jornada de aprendizado em Java Back-end.
